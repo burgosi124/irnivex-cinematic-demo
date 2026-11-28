@@ -1,0 +1,19 @@
+# Cloudflare Pages — legacy URLs from the Lovable site keep working.
+# Vertical pages and pricing now live as sections of the single page.
+/pricing /#pricing 301
+/home-services /#industries 301
+/beauty-wellness /#industries 301
+/law-firms /#industries 301
+/veterinary /#industries 301
+/auto-repair /#industries 301
+/es/pricing /#pricing 301
+/es/home-services /#industries 301
+/es/beauty-wellness /#industries 301
+/es/law-firms /#industries 301
+/es/veterinary /#industries 301
+/es/auto-repair /#industries 301
+# Legal pages now render inside the app (hash routes).
+/privacy /#/privacy 301
+/terms /#/terms 301
+/es/privacy /#/privacy 301
+/es/terms /#/terms 301
